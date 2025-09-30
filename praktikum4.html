@@ -1,0 +1,80 @@
+
+
+<h1>Formulir Pengiriman Resep Baru</h1>
+<form action="/submit-recipe" method="post">
+    <fieldset>
+        <legend>Informasi Dasar Resep</legend>
+
+        <p>
+            <label for="recipe-name">Nama Resep:</label><br>
+            <input type="text" id="recipe-name" name="recipe_name" required maxlength="80">
+        </p>
+        <p>
+            <label for="prep-time">Waktu Persiapan (menit):</label><br>
+            <input type="number" id="prep-time" name="prep_time" min="5" placeholder="Contoh: 45">
+        </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Detail Tambahan</legend>
+        <p>
+            <label for="difficulty">Tingkat Kesulitan (1-5):</label><br>
+            <input type="range" id="difficulty" name="difficulty" min="1" max="5" step="1">
+        </p>
+        <p>
+            <label for="recipe-category">Kategori Resep:</label><br>
+            <input list="categories" id="recipe-category" name="recipe_category">
+            <datalist id="categories">
+                <option value="Makanan Pembuka"></option>
+                <option value="Makanan Utama"></option>
+                <option value="Hidangan Penutup"></option>
+                <option value="Minuman"></option>
+            </datalist>
+        </p>
+    </fieldset>
+
+    <button type="submit">Kirim Resep</button>
+</form>
+<hr>
+<h2>Pratinjau Halaman Resep</h2>
+
+<article>
+    <header>
+        <h1>Judul Resep akan Muncul Di sini</h1>
+        <p>Waktu Persiapan:<time dateetime=PT45M></time></p>
+    </header>
+    <figure>
+        <img src="sate.png" alt="Gambar Hidangan Utama Resep" width="600">
+        <figcaption>Deskripsi singkat atay caption untuk gambar</figcaption>
+    </figure>
+    <p>
+        Deskripsi Lengkap tentang resep akan ada disini. Bahan rahasia kami adalah bumbu spesial 
+        <mark>bumbu spesial</mark> yang membuat semuanya lezat.
+    </p>
+    <details>
+        <summary>Tampilkan informasi gizi</summary>
+        <ul>
+            <li>Kalori : 350kcal</li>
+            <li>Protein : 20kg</li>
+            <li>Karbohidrat : 30g</li>
+        </ul>
+    </details>
+    <h3>Video Tutorial</h3>
+    <Video controls width="600">
+        <source src="Video mp4" type="Video/mp4">
+        maaf, browser anda tidak mendukung pemutaran video.
+        <track
+        label="Bahasa Indonesia"
+        kind="Subtitle"
+        srclang="id"
+        src="subtitle.vtt"
+        default>
+    </Video>
+    <footer>
+        <p>Tingkat Kesulitan: <meter min="0" max="5" value="3" title="3 dari 5">sedang</meter></p>
+    </footer>
+</article>
+
+<body>
+</body>
+
